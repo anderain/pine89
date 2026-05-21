@@ -71,3 +71,7 @@ Generates `pine-test-report.html` with pass/fail results.
 | `pine-test.c` | CLI test driver |
 | `pine-test.py` | Python test suite / HTML report generator |
 | `README.md` | This file |
+
+## License
+
+MIT
